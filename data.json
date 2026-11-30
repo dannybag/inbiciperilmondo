@@ -108,13 +108,13 @@
       {
         "name": "Anonymous",
         "amount": 5,
-        "time": "2 months",
+        "time": "3 months",
         "message": ""
       },
       {
         "name": "Elisabetta C",
         "amount": 100,
-        "time": "2 months",
+        "time": "3 months",
         "message": "Bravo Daniele!!"
       },
       {
@@ -198,12 +198,6 @@
       {
         "name": "Laura F",
         "amount": 10,
-        "time": "3 months",
-        "message": ""
-      },
-      {
-        "name": "Anonymous",
-        "amount": 5,
         "time": "3 months",
         "message": ""
       },
@@ -426,25 +420,25 @@
       {
         "name": "Roberta G",
         "amount": 25,
-        "time": "3 months",
+        "time": "4 months",
         "message": ""
       },
       {
         "name": "Ilaria V",
         "amount": 25,
-        "time": "3 months",
+        "time": "4 months",
         "message": ""
       },
       {
         "name": "Giorgio F",
         "amount": 50,
-        "time": "3 months",
+        "time": "4 months",
         "message": "Ottima iniziativa"
       },
       {
         "name": "Anonymous",
         "amount": 50,
-        "time": "3 months",
+        "time": "4 months",
         "message": ""
       },
       {
