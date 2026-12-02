@@ -84,19 +84,25 @@
       {
         "name": "RENATO P",
         "amount": 30,
-        "time": "2 months",
+        "time": "3 months",
         "message": "Complimenti Daniele!!! Nr. ONE"
+      },
+      {
+        "name": "Anonymous",
+        "amount": 50,
+        "time": "3 months",
+        "message": ""
       },
       {
         "name": "Mariolina&Lorenzo S",
         "amount": 147,
-        "time": "2 months",
+        "time": "3 months",
         "message": "bravo Daniele bellissima iniziativa Mariolina e Lorenzo."
       },
       {
         "name": "Mago M",
         "amount": 50,
-        "time": "2 months",
+        "time": "3 months",
         "message": ""
       },
       {
@@ -414,7 +420,13 @@
       {
         "name": "Walter I",
         "amount": 25,
-        "time": "3 months",
+        "time": "4 months",
+        "message": ""
+      },
+      {
+        "name": "Anonymous",
+        "amount": 25,
+        "time": "4 months",
         "message": ""
       },
       {
