@@ -258,7 +258,7 @@
       {
         "name": "Mariagrazia L",
         "amount": 25,
-        "time": "3 months",
+        "time": "4 months",
         "message": "Ottima idea!"
       },
       {
@@ -484,9 +484,15 @@
         "message": "Adesso devi partire!"
       },
       {
+        "name": "Anonymous",
+        "amount": 10,
+        "time": "5 months",
+        "message": ""
+      },
+      {
         "name": "Lorenzo V",
         "amount": 30,
-        "time": "4 months",
+        "time": "5 months",
         "message": ""
       },
       {
